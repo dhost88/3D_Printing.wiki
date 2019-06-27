@@ -17,6 +17,6 @@ The very first 3D printer in 1986 was an SLA printer created by Chuck Hull. This
 
 ## Glossary of Terms
 
-* **Extruder **- the name for the part of the print head which is responsible for regulating the flow of filament through the nozzle
-* **Filament **- the word that describes the long thing string of material that is purchased by the roll and fed into the print head
-* **Nozzle **- the very tip of the print head that heats up filament and lays it down in long paths. Nozzles come in multiple diameters and switching to a large or smaller nozzle can be useful for speeding up large prints, or for adding more accuracy and detail to smaller ones.
+* **Extruder ** - the name for the part of the print head which is responsible for regulating the flow of filament through the nozzle
+* **Filament ** - the word that describes the long thing string of material that is purchased by the roll and fed into the print head
+* **Nozzle ** - the very tip of the print head that heats up filament and lays it down in long paths. Nozzles come in multiple diameters and switching to a large or smaller nozzle can be useful for speeding up large prints, or for adding more accuracy and detail to smaller ones.
