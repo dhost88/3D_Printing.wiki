@@ -1,0 +1,13 @@
+# 3D Printing, a brief overview and history.
+
+## The first 3D printers and growth
+
+In the early days of 3D printing these machines were large unwieldy beasts that took up rooms, much like computers this technology has advanced to the point where they can now fit comfortably on a desk. The parallel to the computer industry doesn't stop there, 3D printers used to cost in excess of $20,000 at their conception versus today where many reliable high quality machines can be purchased for under $1,000. The 3D printing community continues to grow exponentially as entry into the hobby becomes easier and easier. What were once slow and inaccurate rapid prototyping replicators for large companies and research institutions have evolved into precision machines that almost anyone can own and maintain. 
+
+## Notable achievements
+
+This new technology has brought in a new wave of design solutions, problem solving, and critical thinking. One of the earliest applications for 3D printing was the medical industry. Many great strides were taken in the early development process and eventually lead to the synthetic fabrication of human organs, the first of which was a bladder. The Scientists at Wake Forest Institute for Regenerative Medicine developed a structure to which they could graft human cells and later implant into a human. The program was a success and patients responded positively to the new synthetic organs. 3D printing continues to help the medical community as advancements are made in the field everyday. Bio-Mechanics and Prosthetics are benefiting greatly from the process as custom parts can be fitted to patients in a matter of minutes not months.
+
+## Types of 3D Printers and Technology
+### Fused Deposition Modeling (Material Extrusion)
+This is by far the most common form of 3D printer as it is the most user friendly and cost effective to own and operate. The process works by effectively stacking layers of extruded hot plastic (or other materials, full list here) onto of one another to build a part on top of a build plate. The print head, build plate, or in some cases both, move in three axis relative to each other allowing the print head to move in any direction, create any pattern, and raise or lower. 
