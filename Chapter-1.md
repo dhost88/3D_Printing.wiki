@@ -11,12 +11,12 @@ This new technology has brought in a new wave of design solutions, problem solvi
 
 ![](https://img.newatlas.com/exo-prosthetic-leg-low-cost-beautiful-22.JPG?auto=format%2Ccompress&ch=Width%2CDPR&crop=entropy&fit=crop&h=347&q=60&w=616&s=faf24836c0dd72d4df2f832e8709f632)
 ## Types of 3D Printers and Technology
-### Fused Deposition Modeling (Material Extrusion)
+### Fused Deposition Modeling ([Material Extrusion](https://en.wikipedia.org/wiki/Fused_filament_fabrication#Fused_deposition_modeling))
 This is by far the most common form of 3D printer as it is the most user friendly and cost effective to own and operate. The process works by effectively stacking layers of extruded hot plastic (or other materials, full list here) onto of one another to build a part on top of a build plate. The print head, build plate, or in some cases both, move in three axis relative to each other allowing the print head to move in any direction, create any pattern, and raise or lower. This type of 3D printer is great for creating accurately dimensioned parts in a timely manner.
 
 ![](https://s3-eu-west-1.amazonaws.com/3dhubs-knowledgebase/intro-fdm-3d-printing/2-fdm-steps.png)
-### Stereolithography (SLA)
-[The very first 3D printer](https://3dprint.com/72171/first-3d-printer-chuck-hull/) in 1986 was an [SLA](https://en.wikipedia.org/wiki/Stereolithography) printer created by Chuck Hull. This type of printer uses lasers that are reflected against pivoting mirrors to deflect the beams through a vat of resin. When the beam comes into contact with the resin it hardens it. This printer operates similarly to the extrusion printer as the lasers work on one plane at a time and slowly 'pull' the solidified part out of the vat or resin. This type of printing allows for smoother surface features as well as hollow interiors, and overall more detailed parts when compared to conventional extrusion printers.
+### Stereolithography ([SLA](https://en.wikipedia.org/wiki/Stereolithography))
+[The very first 3D printer](https://3dprint.com/72171/first-3d-printer-chuck-hull/) in 1986 was an SLA printer created by Chuck Hull. This type of printer uses lasers that are reflected against pivoting mirrors to deflect the beams through a vat of resin. When the beam comes into contact with the resin it hardens it. This printer operates similarly to the extrusion printer as the lasers work on one plane at a time and slowly 'pull' the solidified part out of the vat or resin. This type of printing allows for smoother surface features as well as hollow interiors, and overall more detailed parts when compared to conventional extrusion printers.
 
 ![](https://s3-eu-west-1.amazonaws.com/3dhubs-knowledgebase/introduction-sla-3d-printing/8-sla-steps.png)
 ## Glossary of Terms
