@@ -17,7 +17,8 @@ The very first 3D printer in 1986 was an SLA printer created by Chuck Hull. This
 
 ## Glossary of Terms
 
-* **Extruder** - the name for the part of the print head which is responsible for regulating the flow of filament through the nozzle
+* **Extruder** - the name for the part of the print head which is responsible for regulating the flow of filament through the nozzle. It is often a metal gear with teeth that bite into the cold filament strand. This gear then rotates to force the cold strand into the hot nozzle of the printer. The printer software is able to regulate how fast and when this gear spins.
+![](https://i.all3dp.com/wp-content/uploads/2018/03/26155949/extruder-guide_39-772x515.jpg)
 * **Filament** - the word that describes the long thing string of material that is purchased by the roll and fed into the print head. Filament comes in multiple materials and diameters, the most common filaments are 1.75mm in diameter and are some fort of plastic. Each filament material has special properties and are used for different types of prints and in some cases require special printers. Different filament materials will require different temperature and extrusion settings for your printer and they are often outlined on the roll of filament itself.
 ![](https://www.allthat3d.com/wp-content/uploads/2016/07/ec41b02089aebc2ad659852499e9a83b_original.png)
 * **Nozzle** - the very tip of the print head that heats up filament and lays it down in long paths. Nozzles come in multiple diameters and switching to a large or smaller nozzle can be useful for speeding up large prints, or for adding more accuracy and detail to smaller ones.
