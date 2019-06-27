@@ -14,3 +14,9 @@ This is by far the most common form of 3D printer as it is the most user friendl
 
 ### Stereolithography (SLA)
 The very first 3D printer in 1986 was an SLA printer created by Chuck Hull. This type of printer uses lasers that are reflected against pivoting mirrors to deflect the beams through a vat of resin. When the beam comes into contact with the resin it hardens it. This printer operates similarly to the extrusion printer as the lasers work on one plane at a time and slowly 'pull' the solidified part out of the vat or resin. This type of printing allows for smoother surface features as well as hollow interiors, and overall more detailed parts when compared to conventional extrusion printers.
+
+## Glossary of Terms
+
+* Extruder - the name for the part of the print head which is responsible for regulating the flow of filament through the nozzle
+*Filament - the word that describes the long thing string of material that is purchased by the roll and fed into the print head
+* Nozzle - the very tip of the print head that heats up filament and lays it down in long paths. Nozzles come in multiple diameters and switching to a large or smaller nozzle can be useful for speeding up large prints, or for adding more accuracy and detail to smaller ones.
