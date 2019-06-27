@@ -1,1 +1,8 @@
-#Chapter 2
+# Getting Started, the tools and software you will need. Hardware + Software
+Below I go through my recommendations for hardware and software to produce accurate and reliable 3D prints. I have tinkered and messed with many different sizes, brands, and types of 3D printers for the last 5 years. I have learned a lot in those last 5 years (mostly from mistakes) and I'm going to try to help you avoid many of the rookie moves that I pulled as well as avoid certain brands of printers, types of filaments, and tricks that claim to work but don't. Keep in mind this is mostly from personal experience and my anecdotal evidence is sure to differ from other sources on the internet so my best advice would be if you have a question or want to understand something that I mention better, research it. I've spent countless hours on google troubleshooting problems and although I've learned a lot about how to operate 3D printers I still find myself going back to google to find answers to my questions. This hobby and or profession is everchanging as it is so new. New technologies, ideas, and methods appear everyday so its important to stay up to date.
+
+## 3D Printer Recommendations
+[Prusa i3 mk3](https://shop.prusa3d.com/prusa-i3-mk3)
+Prusa consistently makes a quality and often superior product at a much lower price point than its competitors. At **$750** there is no better bang for your buck on the printer market. Many enthusiasts would even put this printer above ones priced at over double in the $1500 area. The Prusa community is large and the support documentation expansive. This makes a great entry level printer due to the many user friendly features such as: auto bed leveling, crash detection, print pausing, and a great support staff. I cant say enough good things about this printer.
+
+![](https://cdn.shopify.com/s/files/1/0151/1735/products/prusa-research-3d-printers-original-reprap-prusa-i3-mk3-diy-kit-1_1400x.jpeg?v=1539829383)
