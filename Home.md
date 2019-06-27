@@ -6,4 +6,8 @@ Here you will learn the basics of Computer Aided Design (CAD) software, specific
 
 In this chapter I address 3D printing's rise to fame, the importance of the rapid/additive manufacturing process, and why everyone should learn about it.
 
+## Chapter 2 - Getting Started, the tools and software you will need. Hardware + Software
+
+This is where our journey together starts, here you will find a list of my personal recommendations for 3D printers,  software required to run them effectively, and other accessories to improve workflow.
+
 
