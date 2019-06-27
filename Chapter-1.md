@@ -22,4 +22,4 @@ The very first 3D printer in 1986 was an SLA printer created by Chuck Hull. This
 * **Nozzle** - the very tip of the print head that heats up filament and lays it down in long paths. Nozzles come in multiple diameters and switching to a large or smaller nozzle can be useful for speeding up large prints, or for adding more accuracy and detail to smaller ones.
 * **Bed** - the bed of the printer is the flat surface that is often temperature controlled. This surface is the maximum x-y plane that can be used to print parts. Therefore when designing parts that will be printed, you must keep in mind the maximum printable area of your printer. For example the popular Prusa i3 has a 250 x 210mm bed and a maximum z axis height of 200mm amounting to a total build volume of 250 x 210 x 200mm, so any part that is going to be printed on this printer must fit within those dimensions.
 
-![ddd](https://https://i.all3dp.com/wp-content/uploads/2018/07/26140712/3d-printer-axes-stackexchangecom-180723-772x498.jpg)
+![](https://i.all3dp.com/wp-content/uploads/2018/07/26140712/3d-printer-axes-stackexchangecom-180723-772x498.jpg)
